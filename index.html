@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📚 Student Attendance Tracker</h1>
+
+        <!-- Add Student -->
+        <div class="form">
+            <input type="text" id="studentName" placeholder="Enter Student Name">
+
+            <input type="text" id="rollNumber" placeholder="Enter Roll Number">
+
+            <button id="addBtn">Add Student</button>
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search by Name or Roll Number">
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats">
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Present</h3>
+                <p id="presentCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Absent</h3>
+                <p id="absentCount">0</p>
+            </div>
+
+        </div>
+
+        <!-- Attendance Table -->
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Roll No.</th>
+                    <th>Name</th>
+                    <th>Status</th>
+                    <th>Attendance %</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="studentList">
+
+                <!-- JavaScript Data -->
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <!-- Download CSV -->
+        <button id="downloadBtn">
+            Download Attendance Report
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
